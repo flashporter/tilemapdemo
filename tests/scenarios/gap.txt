@@ -1,0 +1,6 @@
+# walk off the floor into the gap: the player falls out of the bottom and comes back at the top (wrap);
+# the top screen window glides a long way
+10 touch 160 20
+14 touch up
+30 btn RIGHT down
+200 btn RIGHT up

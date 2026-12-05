@@ -1,0 +1,17 @@
+# Tilemap Demo smoke test. Lower screen = the 400x300 game at 0.8 scale (touch x,y = game x,y * 0.8).
+10 touch 160 20
+14 touch up
+# walk right and jump
+40 btn RIGHT down
+70 btn A down
+72 btn A up
+120 btn RIGHT up
+# draw a line of tiles with the stylus
+130 touch 100 60
+140 touch 120 60
+150 touch 140 60
+160 touch 160 60
+170 touch up
+# switch AUTO -> ALT (button at game 4..84, 276..296 -> touch 3..67, 221..237)
+200 touch 30 228
+206 touch up

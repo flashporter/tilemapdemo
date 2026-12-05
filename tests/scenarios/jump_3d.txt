@@ -1,0 +1,7 @@
+# freeze 80
+# jumping (the top screen window may move) with the 3D slider up: both eyes
+slider 1.0
+10 touch 160 20
+14 touch up
+60 btn A down
+90 btn A up

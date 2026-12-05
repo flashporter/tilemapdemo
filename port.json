@@ -1,0 +1,32 @@
+{
+  "_about": "Settings read by FlashPorter's tools/port.py (docs/PORTING_GUIDE.md); \"translated\": how the game is translated, \"3ds\": what belongs to that console.",
+  "name": "tilemapdemo",
+  "title": "Tilemap Demo",
+  "description": "Flixel FlxTilemap and auto-tiling demo",
+  "author": "LordTim / FlashPorter",
+  "original_repo": "LordTim/FlxTilemap-Demo",
+  "asset_root": "original",
+  "translated": {
+    "_like_native": "port.py check (translated) fails when a tests/scenarios picture differs from the native port's approved tests/golden one (the ALT corner tiles broke twice)",
+    "like_native": true
+  },
+  "3ds": {
+    "keys": [
+      ["LEFT", 37, null, null],
+      ["RIGHT", 39, null, null],
+      ["UP", 38, null, null],
+      ["A", 38, null, null],
+      ["B", 38, null, null],
+      ["L", 16, null, null],
+      ["R", 16, null, null],
+      ["A", 65536, "MenuState", null],
+      ["X", 65536, "PlayState", "Reset"],
+      ["SELECT", 65536, "PlayState", "Quit"]
+    ],
+    "focus": {
+      "state": "PlayState",
+      "object": "player",
+      "dy": 0
+    }
+  }
+}

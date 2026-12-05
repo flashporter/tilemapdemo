@@ -1,0 +1,10 @@
+# freeze 360
+# AUTO -> ALT -> OFF -> AUTO again (must equal the start)
+10 touch 160 20
+14 touch up
+200 touch 30 228
+206 touch up
+260 touch 30 228
+266 touch up
+320 touch 30 228
+326 touch up

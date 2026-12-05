@@ -1,0 +1,8 @@
+# freeze 300
+# AUTO -> ALT -> OFF
+10 touch 160 20
+14 touch up
+200 touch 30 228
+206 touch up
+260 touch 30 228
+266 touch up

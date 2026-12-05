@@ -1,0 +1,32 @@
+{"frame": "#d8eca0",
+ "icon": [
+  {"fill": ["#24342f", "#3c5a44"]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [8, 42]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [24, 42]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [40, 42]},
+  {"pic": "original/spaceman.png", "crop": [0, 0, 16, 16], "at": [20, 18], "scale": 2}
+ ],
+ "banner": [
+  {"fill": "#13191a"},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [8, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [24, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [40, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [56, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [72, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [88, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [104, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [120, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [136, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [152, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [168, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [184, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [200, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [216, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [232, 118]},
+  {"pic": "original/auto_tiles.png", "crop": [160, 0, 16, 16], "at": [248, 118]},
+  {"pic": "original/spaceman.png", "crop": [0, 0, 16, 16], "at": [46, 94], "scale": 2},
+  {"pic": "original/auto_tiles.png", "crop": [0, 0, 16, 16], "at": [214, 102]},
+  {"pic": "original/auto_tiles.png", "crop": [0, 0, 16, 16], "at": [196, 102]},
+  {"pic": "original/auto_tiles.png", "crop": [0, 0, 16, 16], "at": [205, 86]},
+  {"text": "Tilemap", "at": [128, 42], "scale": 4, "color": "#d8eca0", "outline": "#3f6a3c"}
+ ]}
