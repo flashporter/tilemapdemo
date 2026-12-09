@@ -108,8 +108,8 @@ void PlayState_update(PlayState *self)
 	/* Tilemaps can be collided just like any other FlxObject, and flixel */
 	/* automatically collides each individual tile with the object. */
 	FlxG_collide((FlxBasic *)self->player, (FlxBasic *)self->collisionMap, any_obj(NULL));
-	AS3_NN(FlxObject *, self->highlightBox)->x = (floor(((Number)(AS3_NN(Mouse *, FlxG_mouse)->x) / self->TILE_WIDTH)) * self->TILE_WIDTH);
-	AS3_NN(FlxObject *, self->highlightBox)->y = (floor(((Number)(AS3_NN(Mouse *, FlxG_mouse)->y) / self->TILE_HEIGHT)) * self->TILE_HEIGHT);
+	AS3_NN(FlxObject *, self->highlightBox)->x = (as3_floor(((Number)(AS3_NN(Mouse *, FlxG_mouse)->x) / self->TILE_WIDTH)) * self->TILE_WIDTH);
+	AS3_NN(FlxObject *, self->highlightBox)->y = (as3_floor(((Number)(AS3_NN(Mouse *, FlxG_mouse)->y) / self->TILE_HEIGHT)) * self->TILE_HEIGHT);
 	if (Mouse_pressed((Mouse *)FlxG_mouse)) {
 		/* FlxTilemaps can be manually edited at runtime as well. */
 		/* Setting a tile to 0 removes it, and setting it to anything else will place a tile. */
