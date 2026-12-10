@@ -1,0 +1,2 @@
+MenuState.create#3	press A to test
+PlayState.create#7	Tap to place tiles\nL/R+Tap to remove tiles\nD-Pad to move

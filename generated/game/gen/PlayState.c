@@ -61,6 +61,8 @@ void PlayState_ctor(PlayState *self)
 void PlayState_create(PlayState *self)
 {
 	const char *_t1;
+	Number _t2;
+	Number _t3;
 	AS3_SELF(self);
 	PlayState_create_env *_env = as3_alloc_obj(sizeof *_env);
 	_env->up = NULL;
@@ -98,7 +100,7 @@ void PlayState_create(PlayState *self)
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)self->resetBtn);
 	AS3_STORE_FIELD(FlxButton *, self, self->quitBtn, FlxButton_new(((FlxG_width - AS3_NN(FlxButton *, self->resetBtn)->width) - 4), (Number)(((int64_t)FlxG_height - 24)), "Quit", any_fn4(_env, (void *)PlayState_fn3, PlayState_fn3_thunk, 0)));
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)self->quitBtn);
-	AS3_STORE_FIELD(FlxText *, self, self->helperTxt, FlxText_new((12 + (AS3_NN(FlxButton *, self->autoAltBtn)->width * 2)), (Number)(((int64_t)FlxG_height - 30)), 150, "Click to place tiles\nShift-Click to remove tiles\nArrow keys to move", true));
+	AS3_STORE_FIELD(FlxText *, self, self->helperTxt, (_t2 = (12 + (AS3_NN(FlxButton *, self->autoAltBtn)->width * 2)), _t3 = (Number)(((int64_t)FlxG_height - 30)), FlxText_new(_t2, _t3, 150, NativeText_lang("PlayState.create#7", "Click to place tiles\nShift-Click to remove tiles\nArrow keys to move"), true)));
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)self->helperTxt);
 }
 

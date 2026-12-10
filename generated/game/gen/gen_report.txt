@@ -158,6 +158,8 @@ names no source defines (ReferenceError #1065 when reached, as in Flash Player):
 
 untranslated places (AS2C_TODO): 0
 
+texts by id (port/lang): 2 of 2 named ids are in the code
+
 engine functions that are called but not declared in the engine headers: 0
 
 member names used on untyped values (dyn_get/dyn_set/dyn_call): 117
