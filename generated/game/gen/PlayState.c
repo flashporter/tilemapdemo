@@ -68,7 +68,7 @@ void PlayState_create(PlayState *self)
 	FlxG_set_framerate(50);
 	FlxG_set_flashFramerate(50);
 	/* Creates a new tilemap with no arguments */
-	AS3_STORE_WB(FlxTilemap *, self->collisionMap, FlxTilemap_new());
+	AS3_STORE_FIELD(FlxTilemap *, self, self->collisionMap, FlxTilemap_new());
 	/*
 	 * FlxTilemaps are created using strings of comma seperated values (csv)
 	 * This string ends up looking something like this:
@@ -88,17 +88,17 @@ void PlayState_create(PlayState *self)
 	/* Initializes the map using the generated string, the tile images, and the tile size */
 	_t1 = as3_obj_str(Embed_bytes(PlayState_default_auto)), FlxTilemap_loadMap((FlxTilemap *)self->collisionMap, _t1, PlayState_auto_tiles, self->TILE_WIDTH, self->TILE_HEIGHT, FlxTilemap_AUTO, 0, 1, 1);
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)self->collisionMap);
-	AS3_STORE_WB(FlxObject *, self->highlightBox, FlxObject_new(0, 0, (Number)(self->TILE_WIDTH), (Number)(self->TILE_HEIGHT)));
+	AS3_STORE_FIELD(FlxObject *, self, self->highlightBox, FlxObject_new(0, 0, (Number)(self->TILE_WIDTH), (Number)(self->TILE_HEIGHT)));
 	PlayState_setupPlayer((PlayState *)self);
 	/* When switching between modes here, the map is reloaded with it's own data, so the positions of tiles are kept the same */
 	/* Notice that different tilesets are used when the auto mode is switched */
-	AS3_STORE_WB(FlxButton *, self->autoAltBtn, FlxButton_new(4, (Number)(((int64_t)FlxG_height - 24)), "AUTO", any_fn4(_env, (void *)PlayState_fn1, PlayState_fn1_thunk, 0)));
+	AS3_STORE_FIELD(FlxButton *, self, self->autoAltBtn, FlxButton_new(4, (Number)(((int64_t)FlxG_height - 24)), "AUTO", any_fn4(_env, (void *)PlayState_fn1, PlayState_fn1_thunk, 0)));
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)self->autoAltBtn);
-	AS3_STORE_WB(FlxButton *, self->resetBtn, FlxButton_new((8 + AS3_NN(FlxButton *, self->autoAltBtn)->width), (Number)(((int64_t)FlxG_height - 24)), "Reset", any_fn4(_env, (void *)PlayState_fn2, PlayState_fn2_thunk, 0)));
+	AS3_STORE_FIELD(FlxButton *, self, self->resetBtn, FlxButton_new((8 + AS3_NN(FlxButton *, self->autoAltBtn)->width), (Number)(((int64_t)FlxG_height - 24)), "Reset", any_fn4(_env, (void *)PlayState_fn2, PlayState_fn2_thunk, 0)));
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)self->resetBtn);
-	AS3_STORE_WB(FlxButton *, self->quitBtn, FlxButton_new(((FlxG_width - AS3_NN(FlxButton *, self->resetBtn)->width) - 4), (Number)(((int64_t)FlxG_height - 24)), "Quit", any_fn4(_env, (void *)PlayState_fn3, PlayState_fn3_thunk, 0)));
+	AS3_STORE_FIELD(FlxButton *, self, self->quitBtn, FlxButton_new(((FlxG_width - AS3_NN(FlxButton *, self->resetBtn)->width) - 4), (Number)(((int64_t)FlxG_height - 24)), "Quit", any_fn4(_env, (void *)PlayState_fn3, PlayState_fn3_thunk, 0)));
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)self->quitBtn);
-	AS3_STORE_WB(FlxText *, self->helperTxt, FlxText_new((12 + (AS3_NN(FlxButton *, self->autoAltBtn)->width * 2)), (Number)(((int64_t)FlxG_height - 30)), 150, "Click to place tiles\nShift-Click to remove tiles\nArrow keys to move", true));
+	AS3_STORE_FIELD(FlxText *, self, self->helperTxt, FlxText_new((12 + (AS3_NN(FlxButton *, self->autoAltBtn)->width * 2)), (Number)(((int64_t)FlxG_height - 30)), 150, "Click to place tiles\nShift-Click to remove tiles\nArrow keys to move", true));
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)self->helperTxt);
 }
 
@@ -130,7 +130,7 @@ void PlayState_draw(PlayState *self)
 void PlayState_setupPlayer(PlayState *self)
 {
 	AS3_SELF(self);
-	AS3_STORE_WB(FlxSprite *, self->player, FlxSprite_new(64, 220, NULL));
+	AS3_STORE_FIELD(FlxSprite *, self, self->player, FlxSprite_new(64, 220, NULL));
 	FlxSprite_loadGraphic((FlxSprite *)self->player, PlayState_ImgSpaceman, true, true, 16, 0, false);
 	/* bounding box tweaks */
 	AS3_NN(FlxSprite *, self->player)->width = 14;
