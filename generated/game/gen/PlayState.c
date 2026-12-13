@@ -37,14 +37,28 @@ static const GameVT PlayState_gvt = {
 	.FlxBasic_kill = (void *)FlxGroup_kill,
 	.FlxState_create = (void *)PlayState_create,
 };
+static const As3GcRef PlayState_gcRefs[] = {
+	{(uint16_t)offsetof(PlayState, cameras), 0},
+	{(uint16_t)offsetof(PlayState, members), 0},
+	{(uint16_t)offsetof(PlayState, _sortIndex), 0},
+	{(uint16_t)offsetof(PlayState, collisionMap), 0},
+	{(uint16_t)offsetof(PlayState, highlightBox), 0},
+	{(uint16_t)offsetof(PlayState, player), 0},
+	{(uint16_t)offsetof(PlayState, autoAltBtn), 0},
+	{(uint16_t)offsetof(PlayState, resetBtn), 0},
+	{(uint16_t)offsetof(PlayState, quitBtn), 0},
+	{(uint16_t)offsetof(PlayState, helperTxt), 0},
+};
 const As3Class PlayState_class = {
 	"PlayState", &FlxState_class, (void *(*)(void))PlayState_new,
 	.gvt = &PlayState_gvt,
+	.gcRefs = PlayState_gcRefs,
+	.gcRefCount = 10,
 };
 
 PlayState *PlayState_new(void)
 {
-	PlayState *self = as3_alloc_obj(sizeof *self);
+	PlayState *self = as3_alloc_class_obj(sizeof *self);
 	self->klass = &PlayState_class;
 	self->length = NAN;
 	self->TILE_WIDTH = 16;

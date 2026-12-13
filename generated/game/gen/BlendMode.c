@@ -19,11 +19,13 @@ const char *BlendMode_SUBTRACT = "subtract";
 
 const As3Class BlendMode_class = {
 	"BlendMode", NULL, (void *(*)(void))BlendMode_new,
+	.gcRefs = as3_gc_no_refs,
+	.gcRefCount = 0,
 };
 
 BlendMode *BlendMode_new(void)
 {
-	BlendMode *self = as3_alloc_obj(sizeof *self);
+	BlendMode *self = as3_alloc_class_obj(sizeof *self);
 	self->klass = &BlendMode_class;
 	BlendMode_fields((BlendMode *)self);
 	BlendMode_ctor(self);
