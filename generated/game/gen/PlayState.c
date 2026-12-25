@@ -161,9 +161,9 @@ void PlayState_setupPlayer(PlayState *self)
 	AS3_NN(FlxPoint *, AS3_NN(FlxSprite *, self->player)->maxVelocity)->x = 80;
 	AS3_NN(FlxPoint *, AS3_NN(FlxSprite *, self->player)->maxVelocity)->y = 200;
 	/* animations */
-	FlxSprite_addAnimation((FlxSprite *)self->player, "idle", LIST(any_num(0)), 0, true);
-	FlxSprite_addAnimation((FlxSprite *)self->player, "run", LIST(any_num(1), any_num(2), any_num(3), any_num(0)), 12, true);
-	FlxSprite_addAnimation((FlxSprite *)self->player, "jump", LIST(any_num(4)), 0, true);
+	FlxSprite_addAnimation((FlxSprite *)self->player, "idle", LIST_NUMS(0), 0, true);
+	FlxSprite_addAnimation((FlxSprite *)self->player, "run", LIST_NUMS(1, 2, 3, 0), 12, true);
+	FlxSprite_addAnimation((FlxSprite *)self->player, "jump", LIST_NUMS(4), 0, true);
 	FlxGroup_add((FlxGroup *)self, (FlxBasic *)self->player);
 }
 

@@ -21,6 +21,7 @@ const As3Class BlendMode_class = {
 	"BlendMode", NULL, (void *(*)(void))BlendMode_new,
 	.gcRefs = as3_gc_no_refs,
 	.gcRefCount = 0,
+	.qualified = "flash.display::BlendMode",
 };
 
 BlendMode *BlendMode_new(void)
